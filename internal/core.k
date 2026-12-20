@@ -11,6 +11,7 @@ fn fbs_scalar_size(t: const u8[:]) -> i64 {
 }
 
 fn align_up(v: i64, a: i64) -> i64 {
+    if a <= 1 { return v; }
     let rem = v % a;
     return if rem == 0 { v } else { v + (a - rem) };
 }
