@@ -1,0 +1,8 @@
+{
+  "scope": "FlatBuffers (.fbs) 表模式解析与确定性布局输出器，计算对齐偏移与 vtable 槽位，拒绝未知标量类型与未闭合表定义。",
+  "domain": "覆盖不同标量宽度 (byte/int/long/string)、未知类型与未闭合表共 32 组样本。",
+  "mutant": [
+    "if sz == 0 {",
+    "if sz < 0 {"
+  ]
+}
