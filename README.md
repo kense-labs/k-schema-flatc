@@ -1,6 +1,6 @@
 # k-schema-flatc
 
-K0389 · 表模式生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0389 · 表模式生成 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 FlatBuffers (.fbs) 表模式解析与确定性布局输出器，计算对齐偏移与 vtable 槽位，拒绝未知标量类型与未闭合表定义。
 
@@ -11,7 +11,7 @@ FlatBuffers (.fbs) 表模式解析与确定性布局输出器，计算对齐偏�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import schema_flatc;`：
 
 ```sh
-k add kense-labs/k-schema-flatc --version "^0.1.0"
+k add kense-labs/k-schema-flatc --version "^0.1.1"
 k lock
 k audit
 ```
