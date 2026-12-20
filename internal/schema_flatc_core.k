@@ -1,4 +1,4 @@
-namespace core;
+namespace schema_flatc_core;
 
 import std;
 

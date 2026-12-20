@@ -1,7 +1,7 @@
 namespace schema_flatc;
 
 import std;
-import .internal.core;
+import .internal.schema_flatc_core;
 
 struct TableLayout {
     name:         u8[..23] = "",
@@ -42,11 +42,11 @@ fn emit_tables(fbs: const u8[:], out: TableLayout&) -> i64 {
             let fname = trim(fn_raw);
             let ftype = trim(ft_raw);
             if fname.len == 0 { return 1; }
-            let sz = core::fbs_scalar_size(ftype);
+            let sz = schema_flatc_core::fbs_scalar_size(ftype);
             if sz == 0 {
                 return 2;
             }
-            cur_off = core::align_up(cur_off, sz) + sz;
+            cur_off = schema_flatc_core::align_up(cur_off, sz) + sz;
             next.field_count += 1;
         }
     }
